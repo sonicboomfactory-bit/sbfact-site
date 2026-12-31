@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#1b1035"/>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="none" stroke="#37e6ff" stroke-width="8"/>
+  <circle cx="128" cy="128" r="84" fill="none" stroke="#8a2be2" stroke-width="22" stroke-dasharray="330 198" transform="rotate(-150 128 128)"/>
+  <circle cx="128" cy="128" r="84" fill="none" stroke="#37e6ff" stroke-width="22" stroke-dasharray="120 408" transform="rotate(70 128 128)"/>
+  <polygon points="52,44 68,66 52,88 36,66" fill="#37e6ff"/>
+  <polygon points="208,170 222,190 208,210 194,190" fill="#b45cff"/>
+  <g transform="rotate(-40 128 128)">
+    <rect x="58" y="112" width="140" height="32" rx="10" fill="#f4ead5" stroke="#1d1422" stroke-width="8"/>
+    <circle cx="56" cy="108" r="24" fill="#f4ead5" stroke="#1d1422" stroke-width="8"/>
+    <circle cx="56" cy="148" r="24" fill="#f4ead5" stroke="#1d1422" stroke-width="8"/>
+    <circle cx="200" cy="108" r="24" fill="#f4ead5" stroke="#1d1422" stroke-width="8"/>
+    <circle cx="200" cy="148" r="24" fill="#f4ead5" stroke="#1d1422" stroke-width="8"/>
+    <rect x="58" y="116" width="140" height="24" fill="#f4ead5"/>
+  </g>
+</svg>
